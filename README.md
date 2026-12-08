@@ -35,7 +35,7 @@
 
 **Infra & tools**
 <br/>
-<img src="https://skillicons.dev/icons?i=docker,nginx,apache,mysql,mariadb,git,github,gitlab,raspberrypi,figma&perline=10" alt="Docker, Nginx, Apache, MySQL, MariaDB, Git, GitHub, GitLab, Raspberry Pi, Figma" />
+<img src="https://skillicons.dev/icons?i=docker,nginx,mysql,git,github,gitlab,raspberrypi,figma&perline=9" alt="Docker, Nginx, MySQL, Git, GitHub, GitLab, Raspberry Pi, Figma" />
 
 ## 📊 GitHub stats
 
