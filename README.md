@@ -11,7 +11,7 @@
 
 - 🔐 Working at **Deutsche Telekom Security**
 - 🧪 Currently digging into **post-quantum cryptography** and how PQC signatures perform in practice
-- 🛠️ On the side: macOS utilities, Discord bots and the odd FiveM tool
+- 🛠️ On the side: web development and cyber security
 
 ## 🚀 Featured projects
 
