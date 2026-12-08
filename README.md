@@ -1,8 +1,49 @@
+<div align="center">
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/luca_grp06/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/lucagrupinski) 
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0d1117,100:1f6feb&text=Luca%20Grupinski&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Security%20%C2%B7%20Web%20%C2%B7%20Tinkering&descAlignY=60&descSize=16" alt="Luca Grupinski" width="100%" />
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Svelte](https://img.shields.io/badge/svelte-%23f1413d.svg?style=for-the-badge&logo=svelte&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=lucagrp06&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/lucagrupinski)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/luca_grp06/)
+
+</div>
+
+## 👋 About me
+
+- 🔐 Working at **Deutsche Telekom Security**
+- 🧪 Currently digging into **post-quantum cryptography** and how PQC signatures perform in practice
+- 🛠️ On the side: macOS utilities, Discord bots and the odd FiveM tool
+
+## 🚀 Featured projects
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [**ClaudeStrip**](https://github.com/lucagrp06/ClaudeStrip) | Your Claude session and weekly limit, live in the Touch Bar Control Strip | Swift |
+| [**PQC-Signaturen Performance**](https://github.com/lucagrp06/LucaGrupinski_WAB_PQC-Signaturen_Performance) | Performance measurements of post-quantum signature schemes | Python |
+| [**AntiRageBot**](https://github.com/lucagrp06/AntiRageBot) | Detects FiveM ragebots and reports them in the server console | Lua |
+| [**cfxreStatus Discord Bot**](https://github.com/lucagrp06/cfxreStatus_discordbot) | Posts the current cfx.re status to a Discord channel | JavaScript |
+| [**Datenübertragung mit Licht**](https://github.com/lucagrp06/datenuebertragung_mit_licht) | Physics paper (2024): sending data with light | C++ |
+
+## 🧰 Tech stack
+
+**Languages**
+<br/>
+<img src="https://skillicons.dev/icons?i=ts,js,py,java,c,cpp,lua,php,swift&perline=9" alt="TypeScript, JavaScript, Python, Java, C, C++, Lua, PHP, Swift" />
+
+**Frontend & runtime**
+<br/>
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,svelte,vite,nodejs,npm&perline=9" alt="HTML, CSS, React, Next.js, Svelte, Vite, Node.js, npm" />
+
+**Infra & tools**
+<br/>
+<img src="https://skillicons.dev/icons?i=docker,nginx,apache,mysql,mariadb,git,github,gitlab,raspberrypi,figma&perline=10" alt="Docker, Nginx, Apache, MySQL, MariaDB, Git, GitHub, GitLab, Raspberry Pi, Figma" />
+
+## 📊 GitHub stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.shion.dev/api?username=lucagrp06&theme=github_dark&hide_border=true&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=lucagrp06&theme=github_dark&hide_border=true&layout=compact&count_private=true&langs_count=8" alt="Top languages" />
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:1f6feb,100:0d1117" width="100%" alt="" />
