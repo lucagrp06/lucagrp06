@@ -11,7 +11,6 @@
 
 - 🎓 Studying computer science at **Provadis Hochschule**
 - 🔐 Working at **Deutsche Telekom Security**
-- 🧪 Currently digging into **post-quantum cryptography** and how PQC signatures perform in practice
 - 🛠️ On the side: web development and cyber security
 
 ## 🚀 Featured projects
